@@ -22,5 +22,5 @@ Find an issue that you believe it's easy for you. It can be anything, even a sin
 
 Please comment on the issue that you start working on that and create a branch with a relevant name. Prefix your branch with
 
-* feature/ If it's a new feature
-* bugfix/ If you are fixing a bug
+* feature/ : If it's a new feature
+* bugfix/ : If you are fixing a bug
