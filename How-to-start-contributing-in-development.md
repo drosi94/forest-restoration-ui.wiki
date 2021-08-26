@@ -16,3 +16,11 @@ If you are not familiar with some or all of the technologies that we use, please
 
 Here you can find a discussion in GitHub about [tutorials](https://github.com/drosi94/forest-restoration-ui/discussions/106) that you can watch to help you out with most of the technologies that are specified. Also, if you need more personal training/help we can schedule a meeting between us (@drosi94). Also, please join our [Discord Server](https://discord.gg/Vwus8penwk) as we have developer-specific channels
 
+## Step 3
+
+Find an issue that you believe it's easy for you. It can be anything, even a single line of code will help. We try to label the tasks for first-time contributors with "good first issue" but you can pick anything not only them.
+
+Please comment on the issue that you start working on that and create a branch with a relevant name. Prefix your branch with
+
+* feature/ If it's a new feature
+* bugfix/ If you are fixing a bug
