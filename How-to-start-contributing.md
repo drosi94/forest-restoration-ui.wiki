@@ -1,4 +1,4 @@
-# Contributing
+# Contribute in Development
 
 Here we will try to help you contributing to the project as fast as possible
 
