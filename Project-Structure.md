@@ -14,9 +14,10 @@ This is the root package.json and here we define the dependencies, scripts, conf
 
 Also, we define the workspaces (same as packages in lerna.json) as
 
-`  "workspaces": [`
-    `"packages/*"`
-  `],`
+`  "workspaces": [
+    "packages/*"
+  ],
+`
 
 _packages/_
 
