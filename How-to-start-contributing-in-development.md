@@ -33,5 +33,5 @@ After you finish the development and the tests are passing
 
 `yarn run test`
 
-You can create a PR with your changes to trigger the automatic workflows and the team will review it. Check the PR template https://github.com/drosi94/forest-restoration-ui/blob/dev/.github/pull_request_template.md to find how you should write the description of your PR.
+You can create a PR with your changes to trigger the automatic workflows and the team will review it. Check the [PR template ](https://github.com/drosi94/forest-restoration-ui/blob/dev/.github/pull_request_template.md) to find how you should write the description of your PR.
 
