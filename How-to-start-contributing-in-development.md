@@ -24,3 +24,14 @@ Please comment on the issue that you start working on that and create a branch w
 
 * feature/ : If it's a new feature
 * bugfix/ : If you are fixing a bug
+
+Before start developing refer to our code guidelines document (TODO)
+
+## Step 4
+
+After you finish the development and the tests are passing
+
+`yarn run test`
+
+You can create a PR with your changes to trigger the automatic workflows and the team will review it. Check the PR template https://github.com/drosi94/forest-restoration-ui/blob/dev/.github/pull_request_template.md to find how you should write the description of your PR.
+
