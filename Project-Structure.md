@@ -29,7 +29,7 @@ This folder contains firebase-related files. Firebase is our backend service. Th
 
 The main web application that it is deployed in (https://forestrestore.app, https://forestrestoration.gr, https://αποκατάστασηδασών.ελ)
 
-It uses [Next.JS](https://nextjs.org/), [TailwindCSS](https://tailwindcss.com/) and it is deployed using Vercel ang Github Actions
+It uses [Next.JS](https://nextjs.org/), [TailwindCSS](https://tailwindcss.com/) and it is deployed using Vercel and Github Actions
 
 
 ## _packages/shared_
