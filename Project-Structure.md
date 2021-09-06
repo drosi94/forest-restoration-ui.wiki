@@ -1,18 +1,16 @@
-Here we will try to describe the structure of the project in high-level
+This section outlines the structure of the Forest Restoration project.
 
-The repository is structured as Monorepo, meaning that it will contain multiple projects in one code repository. This would be difficult to manage without depending on external packages. This is why we use [Lerna](https://github.com/lerna/lerna) and [Yarn Workspaces](https://classic.yarnpkg.com/en/docs/workspaces/)
+The repository is structured as a Monorepo, i.e., it contains multiple projects that are combined in a single code repository. In order to facilitate it, we rely on specific external packages: [Lerna](https://github.com/lerna/lerna) and [Yarn Workspaces](https://classic.yarnpkg.com/en/docs/workspaces/)
 
-Let's discuss a bit about the configuration files of the monorepo
+Following, we briefly discuss the configuration files of this Monorepo project.
 
 ### _lerna.json_
 
-Here we define the configuration for the Lerna tool. We have defined the `npmClient` as yarn because we use the Yarn Workspaces
+This file contains the configurations for the Lerna tool. Note that, the `npmClient` is defined as “yarn” in order to enable the use of Yarn Workspaces.
 
 ### _package.json_
 
-This is the root package.json and here we define the dependencies, scripts, configurations that will apply to every package.
-
-Also, we define the workspaces (same as packages in lerna.json) as
+This is the root package.json that contains the project dependencies, scripts, and configurations that apply for every other package. Also, we define the workspaces (same as packages in lerna.json) as
 
 `  "workspaces": [
     "packages/*"
@@ -21,11 +19,11 @@ Also, we define the workspaces (same as packages in lerna.json) as
 
 ## _packages/_
 
-In this folder, we include every different project. The root _package.json_ dependencies will be included in every package and each package should define its own _package.json_
+This folder contains every different project that is part of the Monorepo. The root package.json dependencies will be included in every different package and each package must contain its own package.json
 
 ## _packages/firebase_
 
-In this folder, we include everything related to the firebase. Firebase is our backend service. The authentication, database (Cloud Firestore) rules, etc. are located here.
+This folder contains firebase-related files. Firebase is our backend service. The authentication, database (Cloud Firestore) rules, etc. are located here.
 
 ## _packages/pwa_
 
@@ -36,14 +34,14 @@ It uses [Next.JS](https://nextjs.org/), [TailwindCSS](https://tailwindcss.com/) 
 
 ## _packages/shared_
 
-In this package we include everything that can be shared to other packages. A very good example is the UI library that we will try to use in other packages.
+This package includes everything that can be shared to other packages. A very good example is the UI library that should be used by other packages too.
 
 You can find the code of this UI Library in _packages/shared/ui_
 
-It uses React.jS, [TailwindCSS](https://tailwindcss.com/), [HeadlessUI](https://headlessui.dev/)
+It utilizes the React.jS, [TailwindCSS](https://tailwindcss.com/), [HeadlessUI](https://headlessui.dev/) technologies
 
 ## _packages/ui_
 
-In this package we include the documentation of the UI library using [Storybook](https://storybook.js.org/). Is is deployed here (https://ui.forestrestore.app/)
+This package includes the documentation of the UI library using [Storybook](https://storybook.js.org/). It is located in (https://ui.forestrestore.app/)
 
 It is deployed using Vercel ang Github Actions
