@@ -1,3 +1,5 @@
+##  How to install
+
 We use Doppler instead of .env files to keep our secret environmental variables.
 
 You can find the installation guide [here](https://docs.doppler.com/docs/enclave-installation)
