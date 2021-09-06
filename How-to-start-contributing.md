@@ -1,6 +1,6 @@
-# Contribute in Development
+# Contribute to Development
 
-Here we will try to help you contributing to the project as fast as possible
+Here we will try to help you contributing to the project as fast as possible. Please, read the [README](https://github.com/drosi94/forest-restoration-ui#readme) and try to follow the instructions. If you have any issues, send an email to [dev@forestrestoration.gr](dev@forestrestoration.gr) or join in the [Discord Server](https://discord.gg/Vwus8penwk)
 
 ## Step 1
 
