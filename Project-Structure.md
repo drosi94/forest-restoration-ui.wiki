@@ -23,6 +23,10 @@ Also, we define the workspaces (same as packages in lerna.json) as
 
 In this folder, we include every different project. The root _package.json_ dependencies will be included in every package and each package should define its own _package.json_
 
+## _packages/firebase_
+
+In this folder, we include everything related to the firebase. Firebase is our backend service. The authentication, database (Cloud Firestore) rules, etc. are located here.
+
 ## _packages/pwa_
 
 The main web application that it is deployed in (https://forestrestore.app, https://forestrestoration.gr, https://αποκατάστασηδασών.ελ)
